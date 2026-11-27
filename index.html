@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishonch Bank ATB — Zamonaviy moliyaviy yechimlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0B1F3A;
+      --primary-light: #15345E;
+      --accent: #00A86B;
+      --accent-hover: #008F5B;
+      --gold: #F59E0B;
+      --bg: #F4F7FA;
+      --surface: #FFFFFF;
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.05);
+      --shadow-md: 0 10px 30px rgba(11, 31, 58, 0.08);
+      --shadow-lg: 0 20px 50px rgba(11, 31, 58, 0.14);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: #071528;
+      color: #CBD5E1;
+      font-size: 13px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .top-tabs {
+      display: flex;
+      gap: 16px;
+    }
+    .top-tab {
+      color: #94A3B8;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .top-tab.active, .top-tab:hover {
+      color: #FFFFFF;
+    }
+    .top-info {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .top-info span strong {
+      color: var(--accent);
+    }
+
+    /* Navbar */
+    header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: -0.5px;
+    }
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 20px;
+      box-shadow: 0 4px 12px rgba(0, 168, 107, 0.3);
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+    .nav-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(0, 168, 107, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: #F8FAFC;
+    }
+    .btn-white {
+      background: #FFFFFF;
+      color: var(--primary);
+    }
+    .btn-white:hover {
+      background: #F1F5F9;
+      transform: translateY(-2px);
+    }
+
+    /* Mobile menu button */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 26px;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #071528 0%, #0B1F3A 55%, #103A42 100%);
+      color: #FFFFFF;
+      padding: 72px 0 96px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(0,168,107,0.22) 0%, transparent 70%);
+      top: -120px;
+      right: -100px;
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #6EE7B7;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: 46px;
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 20px;
+      letter-spacing: -1px;
+    }
+    .hero p {
+      font-size: 17px;
+      color: #CBD5E1;
+      margin-bottom: 32px;
+      max-width: 540px;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 36px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 24px;
+    }
+    .hero-stat h3 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+    .hero-stat span {
+      font-size: 13px;
+      color: #94A3B8;
+    }
+
+    /* 3D Virtual Card Showcase in Hero */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .bank-card-3d {
+      width: 100%;
+      max-width: 400px;
+      height: 245px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #0F294A 0%, #00A86B 100%);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .bank-card-3d:hover {
+      transform: translateY(-6px) rotate(1deg);
+    }
+    .bank-card-3d::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      top: -60px;
+      right: -60px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1;
+    }
+    .card-chip {
+      width: 44px;
+      height: 32px;
+      background: linear-gradient(135deg, #FDE68A, #F59E0B);
+      border-radius: 7px;
+    }
+    .card-number {
+      font-size: 21px;
+      letter-spacing: 2.5px;
+      font-weight: 700;
+      z-index: 1;
+      margin: 16px 0;
+    }
+    .card-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      z-index: 1;
+    }
+    .card-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      opacity: 0.75;
+      letter-spacing: 1px;
+    }
+    .card-holder {
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .floating-pill {
+      position: absolute;
+      bottom: -22px;
+      left: 10px;
+      background: #FFFFFF;
+      color: var(--text-main);
+      padding: 12px 18px;
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .pill-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #ECFDF5;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    /* Quick Services Bar */
+    .quick-services {
+      margin-top: -42px;
+      position: relative;
+      z-index: 10;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .service-card {
+      background: var(--surface);
+      padding: 22px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      transition: all 0.25s ease;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .service-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: #F0FDF4;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .service-card h4 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .service-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* Section General */
+    section {
+      padding: 72px 0;
+    }
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 44px;
+    }
+    .section-tag {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+    .section-header h2 {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* Currency Exchange Widget */
+    .currency-box {
+      background: var(--surface);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .rates-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .rates-table th {
+      text-align: left;
+      font-size: 12px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .rates-table td {
+      padding: 14px 0;
+      border-bottom: 1px solid #F1F5F9;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .rates-table tr:last-child td {
+      border-bottom: none;
+    }
+    .curr-flag {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+    }
+    .converter-panel {
+      background: #F8FAFC;
+      padding: 24px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+    .converter-panel h3 {
+      font-size: 18px;
+      margin-bottom: 18px;
+      color: var(--primary);
+    }
+    .conv-group {
+      margin-bottom: 14px;
+    }
+    .conv-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+    .conv-input-row {
+      display: flex;
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .conv-input-row input {
+      flex: 1;
+      border: none;
+      padding: 12px 14px;
+      font-size: 16px;
+      font-weight: 700;
+      outline: none;
+      width: 100%;
+    }
+    .conv-input-row select {
+      border: none;
+      background: #F1F5F9;
+      padding: 0 14px;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* Bank Cards Section */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 26px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+    .mini-card-visual {
+      height: 165px;
+      border-radius: 16px;
+      padding: 20px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .bg-uzcard { background: linear-gradient(135deg, #1E3A8A, #3B82F6); }
+    .bg-humo { background: linear-gradient(135deg, #065F46, #10B981); }
+    .bg-visa { background: linear-gradient(135deg, #111827, #374151); border: 1px solid #F59E0B; }
+
+    .product-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
+    .product-card ul {
+      list-style: none;
+      margin: 14px 0 22px;
+    }
+    .product-card ul li {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .product-card ul li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* Interactive Calculators (Credits & Deposits) */
+    .calc-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .calc-tab-btn {
+      padding: 12px 26px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: 0.2s;
+    }
+    .calc-tab-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+    .calculator-wrapper {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .slider-group {
+      margin-bottom: 26px;
+    }
+    .slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .slider-header label {
+      font-weight: 600;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .slider-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      height: 6px;
+      cursor: pointer;
+    }
+    .calc-result-box {
+      background: linear-gradient(145deg, #0B1F3A 0%, #163A63 100%);
+      color: #FFFFFF;
+      padding: 32px;
+      border-radius: 20px;
+    }
+    .res-item {
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .res-item:last-of-type {
+      border-bottom: none;
+      margin-bottom: 24px;
+      padding-bottom: 0;
+    }
+    .res-item span {
+      font-size: 13px;
+      color: #94A3B8;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .res-item strong {
+      font-size: 28px;
+      font-weight: 800;
+      color: #6EE7B7;
+    }
+
+    /* Mobile App Promo */
+    .app-banner {
+      background: linear-gradient(135deg, #0B1F3A 0%, #064E3B 100%);
+      border-radius: 28px;
+      padding: 48px;
+      color: #FFFFFF;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .app-banner h2 {
+      font-size: 34px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .app-banner p {
+      color: #CBD5E1;
+      margin-bottom: 26px;
+      font-size: 16px;
+    }
+    .store-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .store-btn {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .store-btn:hover {
+      background: rgba(255,255,255,0.22);
+    }
+
+    /* Branches & ATMs */
+    .branch-filter {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .filter-chip {
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .filter-chip.active, .filter-chip:hover {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .branch-card {
+      background: var(--surface);
+      padding: 22px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+    .branch-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #ECFDF5;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .branch-card h4 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
+    .branch-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: #071528;
+      color: #CBD5E1;
+      padding: 64px 0 28px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 36px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-col h4 {
+      color: #FFFFFF;
+      font-size: 16px;
+      margin-bottom: 18px;
+    }
+    .footer-col ul {
+      list-style: none;
+    }
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+    .footer-col ul li a {
+      color: #94A3B8;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .footer-col ul li a:hover {
+      color: #FFFFFF;
+    }
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: #64748B;
+    }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 21, 40, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+    .modal-overlay.open {
+      display: flex;
+    }
+    .modal-box {
+      background: #FFFFFF;
+      border-radius: 22px;
+      max-width: 440px;
+      width: 100%;
+      padding: 32px;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+      animation: popIn 0.25s ease;
+    }
+    @keyframes popIn {
+      from { transform: scale(0.94); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: #F1F5F9;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .form-field {
+      margin-bottom: 16px;
+    }
+    .form-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+    .form-field input, .form-field select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-size: 15px;
+      outline: none;
+    }
+    .form-field input:focus {
+      border-color: var(--accent);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #065F46;
+      color: white;
+      padding: 14px 22px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: var(--shadow-lg);
+      transform: translateY(120px);
+      transition: transform 0.3s ease;
+      z-index: 3000;
+    }
+    .toast.show {
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid, .currency-box, .calculator-wrapper, .app-banner {
+        grid-template-columns: 1fr;
+      }
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cards-grid, .branches-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; }
+      .services-grid, .cards-grid, .branches-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-stats { gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-tabs">
+        <span class="top-tab active" onclick="switchAudience(this, 'Jismoniy shaxslar')">Jismoniy shaxslar</span>
+        <span class="top-tab" onclick="switchAudience(this, 'Biznes uchun')">Biznes uchun</span>
+        <span class="top-tab" onclick="switchAudience(this, 'Premium')">Premium</span>
+      </div>
+      <div class="top-info">
+        <span>Aloqa markazi: <strong>1280</strong> (24/7)</span>
+        <span>USD: <strong>12 850 so‘m</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">
+        <div class="logo-icon">IB</div>
+        <span>ISHONCH BANK</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#kartalar">Kartalar</a></li>
+        <li><a href="#kalkulyator">Kreditlar</a></li>
+        <li><a href="#kalkulyator" onclick="setCalcMode('deposit')">Omonatlar</a></li>
+        <li><a href="#valyuta">Valyuta kursi</a></li>
+        <li><a href="#filiallar">Filiallar</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="openModal('loginModal')">Internet-bank</button>
+        <button class="btn btn-primary" onclick="openModal('applyModal')">Karta ochish</button>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge" id="audienceBadge">✨ Jismoniy shaxslar uchun maxsus taklif</div>
+        <h1>Moliyaviy erkinlik va ishonchli kelajak sari qadam</h1>
+        <p>Komissiyasiz pul o‘tkazmalari, 5 daqiqada onlayn mikroqarz va yillik 24% gacha daromadli omonatlar — barchasi bitta ilovada.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="openModal('applyModal')">Onlayn ariza yuborish</button>
+          <a href="#kalkulyator" class="btn btn-white">Kreditni hisoblash</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <h3>1.8 mln+</h3>
+            <span>Faol mijozlar</span>
+          </div>
+          <div class="hero-stat">
+            <h3>24%</h3>
+            <span>Yillik omonat stavkasi</span>
+          </div>
+          <div class="hero-stat">
+            <h3>0%</h3>
+            <span>Kartadan kartaga o‘tkazma</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="bank-card-3d">
+          <div class="card-top">
+            <div class="card-chip"></div>
+            <strong style="letter-spacing:1px;">VISA INFINITE</strong>
+          </div>
+          <div class="card-number">4278 •••• •••• 9042</div>
+          <div class="card-bottom">
+            <div>
+              <div class="card-label">Karta egasi</div>
+              <div class="card-holder">AZIZBEK KARIMOV</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="card-label">Amal qilish</div>
+              <div class="card-holder">09/30</div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-pill">
+          <div class="pill-dot">⚡</div>
+          <div>
+            <div style="font-size:12px; color:#64748B;">Keshbek hisoblandi</div>
+            <div>+ 145 000 so‘m</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Services -->
+  <div class="container quick-services">
+    <div class="services-grid">
+      <div class="service-card" onclick="openModal('applyModal', 'Onlayn Mikroqarz')">
+        <div class="service-icon">💳</div>
+        <div>
+          <h4>Onlayn Mikroqarz</h4>
+          <p>100 mln so‘mgacha 5 daqiqada kartaga</p>
+        </div>
+      </div>
+      <div class="service-card" onclick="setCalcMode('deposit'); document.getElementById('kalkulyator').scrollIntoView();">
+        <div class="service-icon">📈</div>
+        <div>
+          <h4>Yuqori Omonatlar</h4>
+          <p>Yillik 24% gacha kafolatlangan foyda</p>
+        </div>
+      </div>
+      <div class="service-card" onclick="document.getElementById('valyuta').scrollIntoView();">
+        <div class="service-icon">💱</div>
+        <div>
+          <h4>Valyuta Ayirboshlash</h4>
+          <p>Markaziy bankka yaqin qulay kurslar</p>
+        </div>
+      </div>
+      <div class="service-card" onclick="openModal('applyModal', 'Avtokredit')">
+        <div class="service-icon">🚗</div>
+        <div>
+          <h4>Avtokredit</h4>
+          <p>Boshlang‘ich to‘lov 20% dan boshlab</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Currency Exchange Section -->
+  <section id="valyuta">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Valyuta bozori</span>
+        <h2>Bugungi valyuta kurslari va konvertor</h2>
+        <p>Ishonch Bank filiallari va mobil ilovasi orqali valyutalarni onlayn sotib oling yoki soting.</p>
+      </div>
+
+      <div class="currency-box">
+        <div>
+          <table class="rates-table">
+            <thead>
+              <tr>
+                <th>Valyuta</th>
+                <th>Sotib olish</th>
+                <th>Sotish</th>
+                <th>MB kursi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="curr-flag">🇺🇸 USD — AQSH dollari</span></td>
+                <td>12 810 so‘m</td>
+                <td>12 860 so‘m</td>
+                <td>12 835.40</td>
+              </tr>
+              <tr>
+                <td><span class="curr-flag">🇪🇺 EUR — Yevro</span></td>
+                <td>13 850 so‘m</td>
+                <td>14 020 so‘m</td>
+                <td>13 940.15</td>
+              </tr>
+              <tr>
+                <td><span class="curr-flag">🇷🇺 RUB — Rossiya rubli</span></td>
+                <td>132 so‘m</td>
+                <td>140 so‘m</td>
+                <td>136.20</td>
+              </tr>
+              <tr>
+                <td><span class="curr-flag">🇬🇧 GBP — Funt sterling</span></td>
+                <td>16 200 so‘m</td>
+                <td>16 550 so‘m</td>
+                <td>16 380.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="converter-panel">
+          <h3>Tezkor valyuta konvertori</h3>
+          <div class="conv-group">
+            <label>Menda bor:</label>
+            <div class="conv-input-row">
+              <input type="number" id="convAmount" value="100" min="1" oninput="convertCurrency()" />
+              <select id="convFrom" onchange="convertCurrency()">
+                <option value="USD" selected>USD</option>
+                <option value="EUR">EUR</option>
+                <option value="RUB">RUB</option>
+                <option value="UZS">UZS</option>
+              </select>
+            </div>
+          </div>
+          <div class="conv-group">
+            <label>Men olaman:</label>
+            <div class="conv-input-row">
+              <input type="text" id="convResult" readonly />
+              <select id="convTo" onchange="convertCurrency()">
+                <option value="UZS" selected>UZS</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="RUB">RUB</option>
+              </select>
+            </div>
+          </div>
+          <p style="font-size:12px; color:var(--text-muted); margin-top:10px;">* Kurslar avtomatik tarzda bankning joriy tarifi bo‘yicha hisoblanadi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bank Cards Section -->
+  <section id="kartalar" style="background:#FFFFFF;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Bank kartalari</span>
+        <h2>Har bir ehtiyoj uchun qulay kartalar</h2>
+        <p>Kartani onlayn buyurtma qiling — kuryerimiz O‘zbekiston bo‘ylab bepul yetkazib beradi.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="product-card">
+          <div>
+            <div class="mini-card-visual bg-uzcard">
+              <div style="display:flex; justify-content:space-between;">
+                <strong>ISHONCH BANK</strong>
+                <span>UZCARD</span>
+              </div>
+              <div style="font-size:18px; letter-spacing:2px;">8600 •••• •••• 1124</div>
+              <div style="font-size:12px; opacity:0.85;">Milliy valyuta • NFC</div>
+            </div>
+            <h3>Uzcard Duo</h3>
+            <p style="font-size:14px; color:var(--text-muted);">Kundalik xaridlar va to‘lovlar uchun eng qulay milliy karta.</p>
+            <ul>
+              <li>Karta ochish — Bepul</li>
+              <li>Supermarketlarda 3% keshbek</li>
+              <li>Kontaktsiz to‘lov (NFC)</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" style="width:100%;" onclick="openModal('applyModal', 'Uzcard Duo kartasi')">Buyurtma berish</button>
+        </div>
+
+        <div class="product-card">
+          <div>
+            <div class="mini-card-visual bg-humo">
+              <div style="display:flex; justify-content:space-between;">
+                <strong>ISHONCH BANK</strong>
+                <span>HUMO</span>
+              </div>
+              <div style="font-size:18px; letter-spacing:2px;">9860 •••• •••• 4589</div>
+              <div style="font-size:12px; opacity:0.85;">Tezkor to‘lov • 0% komissiya</div>
+            </div>
+            <h3>Humo Smart</h3>
+            <p style="font-size:14px; color:var(--text-muted);">Transport va barcha terminallarda bir tegishda to‘lov imkoniyati.</p>
+            <ul>
+              <li>P2P o‘tkazmalar — 0% komissiya</li>
+              <li>Oylik xizmat haqi — 0 so‘m</li>
+              <li>1 kunda tayyor bo‘ladi</li>
+            </ul>
+          </div>
+          <button class="btn btn-primary" style="width:100%;" onclick="openModal('applyModal', 'Humo Smart kartasi')">Buyurtma berish</button>
+        </div>
+
+        <div class="product-card">
+          <div>
+            <div class="mini-card-visual bg-visa">
+              <div style="display:flex; justify-content:space-between;">
+                <strong style="color:#F59E0B;">ISHONCH GOLD</strong>
+                <span>VISA</span>
+              </div>
+              <div style="font-size:18px; letter-spacing:2px;">4278 •••• •••• 7731</div>
+              <div style="font-size:12px; opacity:0.85;">Xalqaro valyuta • USD / EUR</div>
+            </div>
+            <h3>Visa Gold International</h3>
+            <p style="font-size:14px; color:var(--text-muted);">Dunyo bo‘ylab sayohatlar va xalqaro onlayn xaridlar uchun.</p>
+            <ul>
+              <li>180 dan ortiq davlatda ishlaydi</li>
+              <li>Onlayn konvertatsiya 24/7</li>
+              <li>Aeroport Lounge imtiyozlari</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" style="width:100%;" onclick="openModal('applyModal', 'Visa Gold kartasi')">Buyurtma berish</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Credit & Deposit Calculator -->
+  <section id="kalkulyator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Moliyaviy rejalashtirish</span>
+        <h2>Kredit va Omonat kalkulyatori</h2>
+        <p>O‘zingizga mos summa va muddatni tanlang — oylik to‘lov yoki daromadingizni darhol hisoblang.</p>
+      </div>
+
+      <div class="calc-tabs">
+        <button class="calc-tab-btn active" id="tabCredit" onclick="setCalcMode('credit')">Kredit kalkulyatori</button>
+        <button class="calc-tab-btn" id="tabDeposit" onclick="setCalcMode('deposit')">Omonat kalkulyatori</button>
+      </div>
+
+      <div class="calculator-wrapper">
+        <div>
+          <div class="slider-group">
+            <div class="slider-header">
+              <label id="amountLabel">Kredit summasi</label>
+              <span class="slider-val" id="amountDisplay">30 000 000 so‘m</span>
+            </div>
+            <input type="range" id="amountRange" min="2000000" max="150000000" step="1000000" value="30000000" oninput="updateCalculator()" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label id="termLabel">Kredit muddati</label>
+              <span class="slider-val" id="termDisplay">24 oy</span>
+            </div>
+            <input type="range" id="termRange" min="6" max="60" step="6" value="24" oninput="updateCalculator()" />
+          </div>
+
+          <div style="display:flex; justify-content:space-between; background:#F8FAFC; padding:14px 18px; border-radius:12px; font-size:14px;">
+            <span style="color:var(--text-muted);">Yillik foiz stavkasi:</span>
+            <strong id="rateDisplay" style="color:var(--primary);">22% yillik</strong>
+          </div>
+        </div>
+
+        <div class="calc-result-box">
+          <div class="res-item">
+            <span id="resMainTitle">Oylik to‘lov miqdori</span>
+            <strong id="resMainValue">1 556 346 so‘m</strong>
+          </div>
+          <div class="res-item">
+            <span id="resSubTitle">Jami qaytariladigan summa</span>
+            <strong id="resSubValue" style="font-size:20px; color:#FFFFFF;">37 352 304 so‘m</strong>
+          </div>
+          <button class="btn btn-primary" style="width:100%;" onclick="openModal('applyModal', 'Kalkulyator bo‘yicha ariza')">Onlayn rasmiylashtirish</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile App Banner -->
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="app-banner">
+        <div>
+          <span style="color:#6EE7B7; font-weight:700; font-size:13px; text-transform:uppercase;">Ishonch Mobile</span>
+          <h2>Butun bank cho‘ntagingizda</h2>
+          <p>Kommunal to‘lovlar, 0% komissiyali o‘tkazmalar, onlayn kredit va omonatlarni boshqarish endi yanada oson. Hoziroq yuklab oling!</p>
+          <div class="store-buttons">
+            <button class="store-btn" onclick="showToast('App Store sahifasiga yo‘naltirilmoqda...')"> App Store</button>
+            <button class="store-btn" onclick="showToast('Google Play sahifasiga yo‘naltirilmoqda...')">▶ Google Play</button>
+          </div>
+        </div>
+        <div style="text-align:center;">
+          <div style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:24px; padding:24px; display:inline-block;">
+            <div style="font-size:52px; margin-bottom:8px;">📱</div>
+            <div style="font-weight:700; font-size:16px;">4.9 ★ Reyting</div>
+            <div style="font-size:13px; color:#CBD5E1;">1 200 000+ yuklab olish</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Branches & ATMs -->
+  <section id="filiallar" style="background:#FFFFFF;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hududiy tarmoq</span>
+        <h2>Filiallar va 24/7 bankomatlar</h2>
+        <p>O‘zbekistonning barcha hududlarida sizga yaqin xizmat ko‘rsatish markazlari.</p>
+      </div>
+
+      <div class="branch-filter">
+        <button class="filter-chip active" onclick="filterBranches('all', this)">Barchasi</button>
+        <button class="filter-chip" onclick="filterBranches('Toshkent', this)">Toshkent</button>
+        <button class="filter-chip" onclick="filterBranches('Andijon', this)">Andijon</button>
+        <button class="filter-chip" onclick="filterBranches('Samarqand', this)">Samarqand</button>
+      </div>
+
+      <div class="branches-grid" id="branchesContainer">
+        <!-- JS orqali to'ldiriladi -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="color:#FFFFFF; margin-bottom:14px;">
+            <div class="logo-icon">IB</div>
+            <span>ISHONCH BANK</span>
+          </div>
+          <p style="font-size:14px; color:#94A3B8; margin-bottom:16px;">O‘zbekiston Respublikasi Markaziy bankining 2026-yildagi litsenziyasi asosida faoliyat yurituvchi zamonaviy tijorat banki.</p>
+          <p style="font-size:14px; color:#FFFFFF; font-weight:700;">Ishonch telefoni: 1280</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jismoniy shaxslarga</h4>
+          <ul>
+            <li><a href="#kartalar">Bank kartalari</a></li>
+            <li><a href="#kalkulyator">Onlayn mikroqarz</a></li>
+            <li><a href="#kalkulyator">Yuqori foizli omonatlar</a></li>
+            <li><a href="#valyuta">Valyuta ayirboshlash</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bank haqida</h4>
+          <ul>
+            <li><a href="#">Rahbariyat</a></li>
+            <li><a href="#filiallar">Filiallar va bankomatlar</a></li>
+            <li><a href="#">Moliyaviy hisobotlar</a></li>
+            <li><a href="#">Bo‘sh ish o‘rinlari</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bosh ofis manzili</h4>
+          <p style="font-size:14px; color:#94A3B8; margin-bottom:10px;">Toshkent shahri, Amir Temur shoh ko‘chasi, 45-uy</p>
+          <p style="font-size:14px; color:#94A3B8;">Ish vaqti: Dush – Jum, 09:00 – 18:00</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 «Ishonch Bank» ATB. Barcha huquqlar himoyalangan.</span>
+        <span>Telegram • Instagram • YouTube • Facebook</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Modal -->
+  <div class="modal-overlay" id="applyModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('applyModal')">✕</button>
+      <h3 style="font-size:22px; color:var(--primary); margin-bottom:6px;">Onlayn ariza yuborish</h3>
+      <p style="font-size:14px; color:var(--text-muted); margin-bottom:20px;">Ma'lumotlaringizni qoldiring, operatorimiz 5 daqiqada bog‘lanadi.</p>
+      <form onsubmit="submitApplication(event)">
+        <div class="form-field">
+          <label>Xizmat turi</label>
+          <input type="text" id="modalProduct" value="Onlayn karta ochish" readonly style="background:#F8FAFC; font-weight:600;" />
+        </div>
+        <div class="form-field">
+          <label>Ism va familiyangiz</label>
+          <input type="text" placeholder="Masalan: Sardor Aliyev" required />
+        </div>
+        <div class="form-field">
+          <label>Telefon raqamingiz</label>
+          <input type="tel" placeholder="+998 (90) 123-45-67" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:13px;">Arizani tasdiqlash</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Internet Banking Login Modal -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+      <h3 style="font-size:22px; color:var(--primary); margin-bottom:6px;">Internet-banking tizimi</h3>
+      <p style="font-size:14px; color:var(--text-muted); margin-bottom:20px;">Shaxsiy kabinetga kirish uchun telefon raqamingizni kiriting.</p>
+      <form onsubmit="submitLogin(event)">
+        <div class="form-field">
+          <label>Telefon raqam (Login)</label>
+          <input type="tel" placeholder="+998 (__) ___-__-__" required />
+        </div>
+        <div class="form-field">
+          <label>Parol</label>
+          <input type="password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; padding:13px;">Tizimga kirish</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastBox">Arizangiz muvaffaqiyatli qabul qilindi!</div>
+
+  <script>
+    // 1. Valyuta konvertori logikasi
+    const ratesToUZS = {
+      UZS: 1,
+      USD: 12835,
+      EUR: 13940,
+      RUB: 136
+    };
+
+    function convertCurrency() {
+      const amount = parseFloat(document.getElementById('convAmount').value) || 0;
+      const from = document.getElementById('convFrom').value;
+      const to = document.getElementById('convTo').value;
+
+      const inUZS = amount * ratesToUZS[from];
+      const converted = inUZS / ratesToUZS[to];
+
+      document.getElementById('convResult').value = converted.toLocaleString('uz-UZ', {
+        maximumFractionDigits: 2
+      });
+    }
+    convertCurrency();
+
+    // 2. Kredit va Omonat kalkulyatori logikasi
+    let currentCalcMode = 'credit';
+
+    function setCalcMode(mode) {
+      currentCalcMode = mode;
+      document.getElementById('tabCredit').classList.toggle('active', mode === 'credit');
+      document.getElementById('tabDeposit').classList.toggle('active', mode === 'deposit');
+
+      if (mode === 'credit') {
+        document.getElementById('amountLabel').innerText = 'Kredit summasi';
+        document.getElementById('termLabel').innerText = 'Kredit muddati';
+        document.getElementById('rateDisplay').innerText = '22% yillik';
+        document.getElementById('resMainTitle').innerText = 'Oylik to‘lov miqdori';
+        document.getElementById('resSubTitle').innerText = 'Jami qaytariladigan summa';
+      } else {
+        document.getElementById('amountLabel').innerText = 'Omonat summasi';
+        document.getElementById('termLabel').innerText = 'Omonat muddati';
+        document.getElementById('rateDisplay').innerText = '24% yillik';
+        document.getElementById('resMainTitle').innerText = 'Oylik sof foyda';
+        document.getElementById('resSubTitle').innerText = 'Muddat oxiridagi jami mablag‘';
+      }
+      updateCalculator();
+    }
+
+    function updateCalculator() {
+      const amount = parseFloat(document.getElementById('amountRange').value);
+      const months = parseInt(document.getElementById('termRange').value);
+
+      document.getElementById('amountDisplay').innerText = amount.toLocaleString('uz-UZ') + ' so‘m';
+      document.getElementById('termDisplay').innerText = months + ' oy';
+
+      if (currentCalcMode === 'credit') {
+        const annualRate = 0.22;
+        const monthlyRate = annualRate / 12;
+        const monthlyPayment = (amount * monthlyRate) / (1 - Math.pow(1 + monthlyRate, -months));
+        const totalPayment = monthlyPayment * months;
+
+        document.getElementById('resMainValue').innerText = Math.round(monthlyPayment).toLocaleString('uz-UZ') + ' so‘m';
+        document.getElementById('resSubValue').innerText = Math.round(totalPayment).toLocaleString('uz-UZ') + ' so‘m';
+      } else {
+        const annualRate = 0.24;
+        const monthlyProfit = (amount * annualRate) / 12;
+        const totalAmount = amount + (monthlyProfit * months);
+
+        document.getElementById('resMainValue').innerText = '+ ' + Math.round(monthlyProfit).toLocaleString('uz-UZ') + ' so‘m';
+        document.getElementById('resSubValue').innerText = Math.round(totalAmount).toLocaleString('uz-UZ') + ' so‘m';
+      }
+    }
+    updateCalculator();
+
+    // 3. Filiallar ro'yxati va filtrlash
+    const branchesData = [
+      { city: 'Toshkent', name: 'Bosh amaliyot boshqarmasi', address: 'Amir Temur shoh ko‘chasi, 45-uy', hours: '09:00 – 18:00 • 24/7 Bankomat' },
+      { city: 'Andijon', name: 'Andijon viloyat filiali', address: 'Bobur shoh ko‘chasi, 18-uy', hours: '09:00 – 17:30 • 24/7 Bankomat' },
+      { city: 'Andijon', name: 'Marhamat tuman BXM', address: 'Marhamat tumani, Mustaqillik ko‘chasi, 12', hours: '09:00 – 17:00 • 24/7 Bankomat' },
+      { city: 'Samarqand', name: 'Samarqand shahar filiali', address: 'Registon ko‘chasi, 7-uy', hours: '09:00 – 18:00 • 24/7 Bankomat' },
+      { city: 'Toshkent', name: 'Chilonzor BXM', address: 'Chilonzor 5-mavze, 22-uy', hours: '09:00 – 18:00 • 24/7 Bankomat' },
+      { city: 'Samarqand', name: 'Urgut xizmat ko‘rsatish markazi', address: 'Urgut tumani, Navoiy ko‘chasi, 34', hours: '09:00 – 17:00 • 24/7 Bankomat' }
+    ];
+
+    function renderBranches(filterCity) {
+      const container = document.getElementById('branchesContainer');
+      const filtered = filterCity === 'all' ? branchesData : branchesData.filter(b => b.city === filterCity);
+
+      container.innerHTML = filtered.map(b => `
+        <div class="branch-card">
+          <span class="branch-badge">${b.city}</span>
+          <h4>${b.name}</h4>
+          <p>📍 ${b.address}</p>
+          <p>🕒 ${b.hours}</p>
+        </div>
+      `).join('');
+    }
+    renderBranches('all');
+
+    function filterBranches(city, btn) {
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      renderBranches(city);
+    }
+
+    // 4. Auditoriya almashtirish (Top bar)
+    function switchAudience(el, label) {
+      document.querySelectorAll('.top-tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('audienceBadge').innerText = `✨ ${label} uchun maxsus taklif`;
+    }
+
+    // 5. Modal va Bildirishnoma (Toast)
+    function openModal(id, productName = 'Onlayn bank kartasi') {
+      if (id === 'applyModal') {
+        document.getElementById('modalProduct').value = productName;
+      }
+      document.getElementById(id).classList.add('open');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastBox');
+      toast.innerText = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 3500);
+    }
+
+    function submitApplication(e) {
+      e.preventDefault();
+      closeModal('applyModal');
+      showToast('✅ Arizangiz qabul qilindi! Tez orada bog‘lanamiz.');
+      e.target.reset();
+    }
+
+    function submitLogin(e) {
+      e.preventDefault();
+      closeModal('loginModal');
+      showToast('🔐 Tasdiqlash SMS kodi telefoningizga yuborildi.');
+      e.target.reset();
+    }
+
+    function toggleMobileMenu() {
+      const nav = document.getElementById('navLinks');
+      if (nav.style.display === 'flex') {
+        nav.style.display = 'none';
+      } else {
+        nav.style.display = 'flex';
+        nav.style.flexDirection = 'column';
+        nav.style.position = 'absolute';
+        nav.style.top = '76px';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.background = '#FFFFFF';
+        nav.style.padding = '20px';
+        nav.style.borderBottom = '1px solid #E2E8F0';
+      }
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
